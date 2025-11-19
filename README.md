@@ -15,7 +15,4 @@ This project implements a full Employee Payroll System using:
 ✔ Calculate payroll  
 ✔ Store data permanently using MongoDB  
 
-## How to Run
-1. Install dependencies:
-   ```bash
-   pip install pymongo
+
